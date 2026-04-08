@@ -21,7 +21,7 @@ The environment has been tested on Ubuntu with Python 3.8, PyTorch 1.8.0, and De
    ```
 
 3. **Model Weights**:
-   Ensure the pretrained weights are correctly placed:
+   Download the required checkpoints from [Google Drive](https://drive.google.com/drive/folders/1D5hHFDtgd5RnX__55MmpfOAM83qdGYf0) and place them in the following locations:
    - `output/R50_rgbdconcat_mlc_occatmask_hom_concat/model_final.pth`
    - `foreground_segmentation/rgbd_fg.pth`
 
